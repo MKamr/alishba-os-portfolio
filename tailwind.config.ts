@@ -9,8 +9,12 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        'os-bg': '#060B14',
+        'os-surface': '#0D1525',
+        'os-teal': '#0FFFD4',
+        'os-purple': '#B16FFF',
+        'os-text': '#E8F0FF',
+        'os-muted': '#6B7EA8',
       },
     },
   },
